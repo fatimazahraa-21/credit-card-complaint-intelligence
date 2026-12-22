@@ -1,0 +1,31 @@
+company,issue,complaints,issue_rank
+AMERICAN EXPRESS COMPANY,Problem with a purchase shown on your statement,1990,1
+AMERICAN EXPRESS COMPANY,"Other features, terms, or problems",955,2
+AMERICAN EXPRESS COMPANY,"Advertising and marketing, including promotional offers",543,3
+"BANK OF AMERICA, NATIONAL ASSOCIATION",Problem with a purchase shown on your statement,2832,1
+"BANK OF AMERICA, NATIONAL ASSOCIATION","Other features, terms, or problems",659,2
+"BANK OF AMERICA, NATIONAL ASSOCIATION",Fees or interest,449,3
+BARCLAYS BANK DELAWARE,Problem with a purchase shown on your statement,999,1
+BARCLAYS BANK DELAWARE,"Other features, terms, or problems",348,2
+BARCLAYS BANK DELAWARE,Getting a credit card,306,3
+"Bread Financial Holdings, Inc.",Fees or interest,1227,1
+"Bread Financial Holdings, Inc.",Problem with a purchase shown on your statement,595,2
+"Bread Financial Holdings, Inc.",Getting a credit card,291,3
+CAPITAL ONE FINANCIAL CORPORATION,Problem with a purchase shown on your statement,4436,1
+CAPITAL ONE FINANCIAL CORPORATION,"Other features, terms, or problems",1846,2
+CAPITAL ONE FINANCIAL CORPORATION,Getting a credit card,1349,3
+"CITIBANK, N.A.",Problem with a purchase shown on your statement,4755,1
+"CITIBANK, N.A.","Other features, terms, or problems",1469,2
+"CITIBANK, N.A.",Fees or interest,1375,3
+GOLDMAN SACHS BANK USA,Problem with a purchase shown on your statement,2031,1
+GOLDMAN SACHS BANK USA,Getting a credit card,144,2
+GOLDMAN SACHS BANK USA,"Other features, terms, or problems",142,3
+JPMORGAN CHASE & CO.,Problem with a purchase shown on your statement,2413,1
+JPMORGAN CHASE & CO.,"Other features, terms, or problems",1446,2
+JPMORGAN CHASE & CO.,"Advertising and marketing, including promotional offers",622,3
+SYNCHRONY FINANCIAL,Problem with a purchase shown on your statement,2401,1
+SYNCHRONY FINANCIAL,Fees or interest,1988,2
+SYNCHRONY FINANCIAL,Closing your account,820,3
+WELLS FARGO & COMPANY,Problem with a purchase shown on your statement,1346,1
+WELLS FARGO & COMPANY,"Other features, terms, or problems",509,2
+WELLS FARGO & COMPANY,Getting a credit card,409,3

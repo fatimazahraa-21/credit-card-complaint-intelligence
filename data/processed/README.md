@@ -1,0 +1,2 @@
+# Original SQL aggregate results
+These eleven CSVs are preserved from the original student project. They contain aggregate counts, shares and company labels from public CFPB complaint data, not complaint-level records. Query names correspond to the reconstructed scripts in ../../sql/. The cleaned complaint-level CSV and raw historical export are intentionally excluded from the publication package.
