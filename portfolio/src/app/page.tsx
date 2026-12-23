@@ -5,6 +5,7 @@ import { Icons } from "@/components/icons";
 import ContactSection from "@/components/section/contact-section";
 import ProjectsSection from "@/components/section/projects-section";
 import WorkSection from "@/components/section/work-section";
+import { PortfolioPhoto } from "@/components/portfolio-photo";
 import { MapPin, GraduationCap, ChartNoAxesCombined, Database, Workflow, Calculator, Trophy, UsersRound, HeartHandshake, BookOpen } from "lucide-react";
 
 const skills = [
@@ -66,10 +67,35 @@ export default function Page() {
           <div className="section-heading"><div><h2>Education &amp; activities</h2></div></div>
           <div className="education-card glow-card"><span className="company-mark blue">D</span><div className="education-copy"><h3>Drexel University</h3><p>LeBow College of Business · Pennoni Honors College</p><p className="education-degree">B.S. Business &amp; Economics · Accounting minor</p><div className="skill-chips"><span>3.74 GPA</span><span>Dean&apos;s List</span><span>A.J. Drexel Scholarship</span><span>Solms Endowed Scholarship</span></div></div><span className="work-date">Expected Jun 2027</span></div>
           <div className="leadership-grid">
-            <article className="leadership-card glow-card"><Trophy size={21}/><h3>Johnson &amp; Johnson Case Competition</h3><p>First-place team · April 2025</p><small>Led a team of five in a strategic acquisition recommendation, using NPV, IRR, and financial evaluation.</small></article>
-            <article className="leadership-card glow-card"><UsersRound size={21}/><h3>Delta Sigma Pi</h3><p>Member</p><small>Professional business fraternity focused on professional development, collaboration and networking.</small></article>
-            <article className="leadership-card glow-card"><HeartHandshake size={21}/><h3>Student Ambassador &amp; Peer Mentor</h3><p>Drexel University</p><small>Guide prospective students and families, lead campus tours, and mentor peers navigating co-op experiences.</small></article>
-            <article className="leadership-card glow-card"><BookOpen size={21}/><h3>Camp Business Counselor</h3><p>Summer 2025 &amp; 2026</p><small>Mentored high-school business students; guided the 2025 team to victory in the final pitch competition.</small></article>
+            <article className="leadership-card glow-card activity-feature">
+              <div className="activity-gallery">
+                <PortfolioPhoto photo={{src:"/photos/johnson-johnson-team.jpg",alt:"Fatima with her Johnson & Johnson case competition team and event participants",caption:"Johnson & Johnson case competition · 2025",width:1280,height:960,position:"center 60%"}}/>
+                <PortfolioPhoto photo={{src:"/photos/johnson-johnson-finalists.jpg",alt:"The five-member winning competition team",caption:"Winning team",width:600,height:800,position:"center 75%"}}/>
+              </div>
+              <div className="activity-heading"><Trophy size={20}/><h3>Johnson &amp; Johnson Case Competition</h3></div>
+              <p>First place · April 2025</p>
+              <small>Collaborated in a five-person team to evaluate three breast cancer-focused startups from J&amp;J’s ZLABS incubator. Used financial modeling, scenario analysis and risk assessment to recommend an acquisition for solid tumor oncology, then presented findings to J&amp;J executives.</small>
+              <a className="activity-link" href="https://www.linkedin.com/feed/update/urn:li:activity:7327796217084588034/" target="_blank" rel="noopener noreferrer">View announcement <span aria-hidden="true">↗</span></a>
+            </article>
+            <article className="leadership-card glow-card activity-feature">
+              <div className="activity-gallery">
+                <PortfolioPhoto photo={{src:"/photos/camp-business-2026.jpg",alt:"Fatima and the Camp Business counselors with the 2026 participants on a Drexel rooftop",caption:"Camp Business · Summer 2026",width:1280,height:960,position:"center 65%"}}/>
+                <PortfolioPhoto photo={{src:"/photos/camp-business-2025.jpg",alt:"Fatima with the first-place Camp Business pitch team at the awards ceremony",caption:"2025 pitch winners",width:600,height:800,position:"center 60%"}}/>
+              </div>
+              <div className="activity-heading"><BookOpen size={20}/><h3>Camp Business Counselor</h3></div>
+              <p>Summer 2025 &amp; 2026 · LeBow College of Business</p>
+              <small>Reselected for a second consecutive summer. Mentored 120+ high school students in finance, entrepreneurship and business strategy, facilitating workshops and team-building activities. Coached a student team to first place in the 2025 final business pitch competition.</small>
+            </article>
+            <article className="leadership-card glow-card activity-feature">
+              <PortfolioPhoto className="ambassador-photo" photo={{src:"/photos/student-ambassadors.jpg",alt:"Drexel student ambassador team gathered at a university event",caption:"Drexel Student Ambassadors",width:815,height:623,position:"center 60%"}}/>
+              <div className="activity-heading"><HeartHandshake size={20}/><h3>Student Ambassador &amp; Peer Mentor</h3></div>
+              <p>Drexel University · 2023 – Present</p>
+              <small>Represent Drexel through campus tours, student events and workshops. As a Steinbright Peer Mentor since September 2025, guide students in career exploration, recruitment preparation, goal-setting and navigating co-op experiences.</small>
+            </article>
+            <div className="activity-memberships">
+              <article className="leadership-card glow-card"><div className="activity-heading"><UsersRound size={20}/><h3>Delta Sigma Pi</h3></div><p>Member · May 2024 – Present</p><small>Initiated into the Omega Chi Chapter’s Iota class in Spring 2024. Participate in professional development, collaboration and networking.</small></article>
+              <article className="leadership-card glow-card"><div className="activity-heading"><ChartNoAxesCombined size={20}/><h3>Drexel Economics Society</h3></div><p>General Board · Events Committee · Oct 2024 – Present</p><small>Contribute to planning events that engage the Drexel economics community.</small></article>
+            </div>
           </div>
         </section>
         <ContactSection/>

@@ -128,3 +128,28 @@ body{background-color:var(--glass-bg-color);background-image:var(--glass-backdro
 @media(max-width:470px){.hero h1{font-size:2.5rem}.header-cta{padding:8px 11px}.button{padding:10px 13px}.hero-metrics>div strong{font-size:1.1rem}.hero-metrics span{font-size:.7rem}.header-theme{display:none}.section-heading h2{font-size:1.65rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.glow-card:hover,.primary-button:hover{transform:none}}
 @media(prefers-reduced-transparency:reduce){.hero::before{display:none}}
+
+/* Real event and project photography, integrated into the existing glass cards. */
+.portfolio-photo{margin:0;min-width:0;display:flex;flex-direction:column;gap:7px}
+.portfolio-photo>a{display:block;overflow:hidden;border-radius:15px;border:1px solid var(--glass-border);background:var(--glass-fill);box-shadow:var(--glass-highlight),0 5px 15px rgba(36,71,113,.1);transition:box-shadow .2s}
+.portfolio-photo>a:hover,.portfolio-photo>a:focus-visible{box-shadow:var(--glass-highlight),var(--glass-hover);outline-offset:3px}
+.portfolio-photo img{width:100%;height:100%;display:block;object-fit:cover;transition:transform .3s}
+.portfolio-photo>a:hover img{transform:scale(1.025)}
+.portfolio-photo figcaption{font-size:.75rem;color:var(--glass-muted);line-height:1.35;font-weight:500}
+.activity-gallery{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:9px;margin-bottom:7px}
+.activity-gallery .portfolio-photo>a{aspect-ratio:1.25}
+.activity-gallery .portfolio-photo:nth-child(2)>a{aspect-ratio:.78}
+.activity-heading{display:flex;align-items:flex-start;gap:9px}
+.activity-heading svg{flex:none;color:var(--glass-accent);stroke-width:1.65;margin-top:2px}
+.activity-heading h3{line-height:1.3}
+.activity-feature{gap:9px}
+.activity-link{display:inline-flex;align-items:center;gap:5px;font-size:.84rem;font-weight:650;color:var(--glass-accent);margin-top:4px;align-self:flex-start}
+.activity-link:hover{text-decoration:underline;text-underline-offset:3px}
+.activity-memberships{display:grid;gap:14px;grid-template-rows:1fr 1fr}
+.ambassador-photo{margin-bottom:7px}
+.ambassador-photo>a{aspect-ratio:2.25}
+.project-photo>a{aspect-ratio:1.95}
+.project-photo{margin-bottom:5px}
+.project-evidence{font-size:.82rem!important;line-height:1.5!important;color:var(--glass-muted)}
+@media(max-width:700px){.activity-gallery{gap:6px}.portfolio-photo figcaption{font-size:.72rem}.project-photo>a{aspect-ratio:1.65}}
+@media(prefers-reduced-motion:reduce){.portfolio-photo img{transition:none}.portfolio-photo>a:hover img{transform:none}}
