@@ -1,7 +1,7 @@
 "use client";
 
 import { Button } from "@/components/ui/button";
-import { MoonIcon, SunIcon } from "@radix-ui/react-icons";
+import { Moon, Sun } from "lucide-react";
 import { useTheme } from "next-themes";
 import { cn } from "@/lib/utils";
 
@@ -16,8 +16,8 @@ export function ModeToggle({ className }: { className?: string }) {
       className={cn(className)}
       onClick={() => setTheme(theme === "dark" ? "light" : "dark")}
     >
-      <SunIcon className="h-full w-full dark:hidden" />
-      <MoonIcon className="hidden h-full w-full dark:block" />
+      <Sun strokeWidth={1.7} className="h-full w-full dark:hidden" />
+      <Moon strokeWidth={1.7} className="hidden h-full w-full dark:block" />
     </Button>
   );
 }

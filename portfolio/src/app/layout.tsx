@@ -4,6 +4,8 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import { DATA } from "@/data/resume";
 import type { Metadata } from "next";
 import "./globals.css";
+import "../../public/glass-material.css";
+import "./liquid-glass.css";
 
 export const metadata: Metadata = {
   title: { default: "Fatima Zahra | Business & Data Analytics", template: "%s | Fatima Zahra" },

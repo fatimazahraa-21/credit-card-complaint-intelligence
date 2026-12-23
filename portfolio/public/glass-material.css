@@ -1,0 +1,55 @@
+/* Shared original glass material for the portfolio and standalone case study.
+   Interactive controls use the clearest material; content stays readable. */
+:root {
+  --glass-ink:#152c42;
+  --glass-muted:#415d75;
+  --glass-accent:#205d8b;
+  --glass-button:#175786;
+  --glass-button-text:#fff;
+  --glass-solid:#f5faff;
+  --glass-panel:linear-gradient(135deg,rgba(255,255,255,.76),rgba(242,249,255,.48));
+  --glass-control:linear-gradient(145deg,rgba(255,255,255,.85),rgba(228,240,250,.55));
+  --glass-fill:rgba(241,248,255,.67);
+  --glass-border:rgba(255,255,255,.88);
+  --glass-seam:rgba(72,115,153,.18);
+  --glass-highlight:inset 0 1px 0 rgba(255,255,255,.98),inset 0 -1px 1px rgba(89,134,167,.13),inset 1px 0 0 rgba(255,255,255,.55),inset -1px 0 0 rgba(255,255,255,.42);
+  --glass-shadow:0 10px 28px rgba(42,83,123,.09),0 2px 6px rgba(34,76,113,.06);
+  --glass-hover:0 14px 32px rgba(42,95,142,.17),0 2px 8px rgba(48,106,153,.11);
+  --glass-blur:blur(22px) saturate(145%);
+  --glass-bg-color:#eaf2fa;
+  --glass-backdrop:
+    radial-gradient(ellipse at 5% 11%,rgba(161,204,245,.68) 0%,transparent 49%),
+    radial-gradient(ellipse at 96% 31%,rgba(183,221,239,.72) 0%,transparent 48%),
+    radial-gradient(ellipse at 43% 82%,rgba(202,221,248,.74) 0%,transparent 55%),
+    linear-gradient(142deg,#f8fcff 0%,#e7f1fa 54%,#f2f8fd 100%);
+  --glass-primary-gradient:linear-gradient(142deg,#387eb0,#1b567f 58%,#154a72);
+}
+.dark {
+  --glass-ink:#f2f7fc;
+  --glass-muted:#c0d0df;
+  --glass-accent:#a7d8fb;
+  --glass-button:#a7d8fb;
+  --glass-button-text:#142e43;
+  --glass-solid:#192f44;
+  --glass-panel:linear-gradient(135deg,rgba(44,68,92,.79),rgba(23,44,67,.68));
+  --glass-control:linear-gradient(145deg,rgba(66,94,119,.75),rgba(30,51,73,.68));
+  --glass-fill:rgba(37,61,84,.8);
+  --glass-border:rgba(169,201,231,.26);
+  --glass-seam:rgba(176,210,242,.19);
+  --glass-highlight:inset 0 1px 0 rgba(224,244,255,.2),inset 0 -1px 1px rgba(5,20,40,.6),inset 1px 0 0 rgba(231,248,255,.10),inset -1px 0 0 rgba(231,248,255,.06);
+  --glass-shadow:0 10px 28px rgba(4,12,25,.25),0 2px 6px rgba(3,16,33,.15);
+  --glass-hover:0 14px 32px rgba(4,13,28,.38),0 0 20px rgba(119,186,236,.13);
+  --glass-bg-color:#112236;
+  --glass-backdrop:
+    radial-gradient(ellipse at 8% 9%,rgba(35,83,124,.56) 0%,transparent 48%),
+    radial-gradient(ellipse at 93% 32%,rgba(41,91,128,.45) 0%,transparent 45%),
+    radial-gradient(ellipse at 38% 81%,rgba(38,70,112,.54) 0%,transparent 56%),
+    linear-gradient(135deg,#14263b,#0b1829 60%,#19324a);
+  --glass-primary-gradient:linear-gradient(145deg,#d3edff,#a7d8fb 57%,#86bbe6);
+}
+@supports not (backdrop-filter:blur(1px)) {
+  :root {--glass-panel:var(--glass-solid);--glass-control:var(--glass-solid);--glass-fill:var(--glass-solid)}
+}
+@media(prefers-reduced-transparency:reduce) {
+  :root,.dark {--glass-panel:var(--glass-solid);--glass-control:var(--glass-solid);--glass-fill:var(--glass-solid);--glass-blur:none;--glass-backdrop:none}
+}

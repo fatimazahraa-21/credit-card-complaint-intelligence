@@ -9,3 +9,6 @@ A personal portfolio adapted from the MIT-licensed [Magic UI portfolio template]
 - The standalone credit-card case study is in `public/case-study`.
 
 No private employer files are included. Published portfolio work metrics are from the résumé supplied by Fatima; modeled financial outcomes in the credit-card case study are illustrative, not realized savings.
+
+### Visual system
+The portfolio and published case study use an original web glass material inspired by Apple's [Liquid Glass materials guidance](https://developer.apple.com/design/human-interface-guidelines/materials), with a cool blue palette, layered translucent surfaces, reflected edges, and restrained hover responses. The icon set uses [Lucide](https://lucide.dev/) (ISC), included as an installed dependency, alongside existing social-brand symbols. The shared material supplies reduced-transparency and browser fallback rules; the report imagery and analytical data are unchanged.
