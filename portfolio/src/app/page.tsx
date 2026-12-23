@@ -48,7 +48,7 @@ export default function Page() {
           </div>
           <div className="hero-metrics">
             <div><strong>3</strong><span>PECO co-op rotations</span></div>
-            <div><strong>3.66</strong><span>GPA · Pennoni Honors</span></div>
+            <div><strong>3.74</strong><span>GPA · Pennoni Honors</span></div>
             <div><strong>91K+</strong><span>Complaint records analyzed</span></div>
           </div>
         </section>
@@ -64,7 +64,7 @@ export default function Page() {
         </section>
         <section id="education" className="content-section">
           <div className="section-heading"><div><h2>Education &amp; activities</h2></div></div>
-          <div className="education-card glow-card"><span className="company-mark blue">D</span><div className="education-copy"><h3>Drexel University</h3><p>LeBow College of Business · Pennoni Honors College</p><p className="education-degree">B.S. Business &amp; Economics · Accounting minor</p><div className="skill-chips"><span>3.66 GPA</span><span>Dean&apos;s List</span><span>A.J. Drexel Scholarship</span><span>Solms Endowed Scholarship</span></div></div><span className="work-date">Expected Jun 2027</span></div>
+          <div className="education-card glow-card"><span className="company-mark blue">D</span><div className="education-copy"><h3>Drexel University</h3><p>LeBow College of Business · Pennoni Honors College</p><p className="education-degree">B.S. Business &amp; Economics · Accounting minor</p><div className="skill-chips"><span>3.74 GPA</span><span>Dean&apos;s List</span><span>A.J. Drexel Scholarship</span><span>Solms Endowed Scholarship</span></div></div><span className="work-date">Expected Jun 2027</span></div>
           <div className="leadership-grid">
             <article className="leadership-card glow-card"><Trophy size={21}/><h3>Johnson &amp; Johnson Case Competition</h3><p>First-place team · April 2025</p><small>Led a team of five in a strategic acquisition recommendation, using NPV, IRR, and financial evaluation.</small></article>
             <article className="leadership-card glow-card"><UsersRound size={21}/><h3>Delta Sigma Pi</h3><p>Member</p><small>Professional business fraternity focused on professional development, collaboration and networking.</small></article>
