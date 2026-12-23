@@ -5,11 +5,11 @@ import { Python } from "@/components/ui/svgs/python";
 export const DATA = {
   name: "Fatima Zahra",
   initials: "FZ",
-  url: "https://fatima-zahra-portfolio.vercel.app",
+  url: "https://fatima-zahra-portfolio-xi.vercel.app",
   location: "Philadelphia, PA",
   description: "Business & data analytics | SQL, Power BI, Excel and Microsoft Power Platform",
   summary: "I'm a Business & Economics student at Drexel University, with an Accounting minor and three PECO/Exelon co-op rotations. I build practical analytics and automation solutions that make complex information clear and repetitive work simpler. I'm drawn to business and data analyst roles where I can combine quantitative thinking, technology, and stakeholder collaboration.",
-  avatarUrl: "",
+  avatarUrl: "/fatima-zahra.webp",
   skills: [
     { name: "SQL" }, { name: "Python", icon: Python }, { name: "Power BI" }, { name: "DAX" },
     { name: "Power Query" }, { name: "Advanced Excel" }, { name: "Power Automate" },
@@ -31,13 +31,13 @@ export const DATA = {
   },
   work: [
     {
-      id: "lcs", company: "PECO · Exelon", title: "Associate Accounts Manager Co-op", division: "Large Commercial Services", start: "Sep 2026", end: "Present", logo: "P", tone: "lavender", description: "Support large commercial and industrial customer relationships, contract management, cross-functional coordination, and operational improvement initiatives.", bullets: ["Coordinate with internal departments on large commercial and industrial customer requests, service needs, and contract administration.", "Support development of a structured contract management process using SharePoint and Excel.", "Identify opportunities for improved reporting, process optimization, and automation."]
+      id: "lcs", company: "PECO · Exelon", title: "Associate Accounts Manager Co-op", division: "Large Commercial Services", start: "Sep 2026", end: "Present", logo: "P", tone: "sky", description: "Support large commercial and industrial customer relationships, contract management, cross-functional coordination, and operational improvement initiatives.", bullets: ["Coordinate with internal departments on large commercial and industrial customer requests, service needs, and contract administration.", "Support development of a structured contract management process using SharePoint and Excel.", "Identify opportunities for improved reporting, process optimization, and automation."]
     },
     {
-      id: "pmo", company: "PECO · Exelon", title: "Business Analyst Co-op", division: "Project Management Office", start: "Sep 2025", end: "Mar 2026", logo: "P", tone: "lavender", description: "Designed analytics and automated workflows for project management, engagement, and knowledge sharing.", bullets: ["Developed Power BI reports across 5+ PMO initiatives, contributing to a 40% increase in meeting participation.", "Optimized 15+ Contractor of Choice report imports using Excel macros and Power Apps, saving 30–40 minutes daily.", "Centralized 50+ meeting and survey records using SharePoint and Power Automate, improving reporting efficiency by 70%.", "Launched a SharePoint CAPM/PMP resource hub with 20+ resources for 50+ users."]
+      id: "pmo", company: "PECO · Exelon", title: "Business Analyst Co-op", division: "Project Management Office", start: "Sep 2025", end: "Mar 2026", logo: "P", tone: "sky", description: "Designed analytics and automated workflows for project management, engagement, and knowledge sharing.", bullets: ["Developed Power BI reports across 5+ PMO initiatives, contributing to a 40% increase in meeting participation.", "Optimized 15+ Contractor of Choice report imports using Excel macros and Power Apps, saving 30–40 minutes daily.", "Centralized 50+ meeting and survey records using SharePoint and Power Automate, improving reporting efficiency by 70%.", "Launched a SharePoint CAPM/PMP resource hub with 20+ resources for 50+ users."]
     },
     {
-      id: "electric", company: "PECO · Exelon", title: "Business Analyst Co-op", division: "Electric Operations · Work Management", start: "Sep 2024", end: "Mar 2025", logo: "P", tone: "lavender", description: "Translated project, financial, and operational data into more reliable reporting and forecasting.", bullets: ["Automated Excel KPI reporting with Power Automate file delivery, reducing processing time by 80%.", "Supported contract payment authorizations and requisitions for 10+ vendors.", "Generated 50+ work order reports and streamlined project closeouts using Hyperion Financials and Asset Suite 8.", "Built Power BI variance analysis dashboards for 20+ projects, improving forecast accuracy by 35%."]
+      id: "electric", company: "PECO · Exelon", title: "Business Analyst Co-op", division: "Electric Operations · Work Management", start: "Sep 2024", end: "Mar 2025", logo: "P", tone: "sky", description: "Translated project, financial, and operational data into more reliable reporting and forecasting.", bullets: ["Automated Excel KPI reporting with Power Automate file delivery, reducing processing time by 80%.", "Supported contract payment authorizations and requisitions for 10+ vendors.", "Generated 50+ work order reports and streamlined project closeouts using Hyperion Financials and Asset Suite 8.", "Built Power BI variance analysis dashboards for 20+ projects, improving forecast accuracy by 35%."]
     },
     {
       id: "ra", company: "Drexel University", title: "Accounting Research Assistant", division: "LeBow College of Business", start: "Jan 2024", end: "Jul 2024", logo: "D", tone: "blue", description: "Improved quantitative reporting and enabled self-service analytics.", bullets: ["Built predictive Excel budget models using regression and scenario forecasting, improving variance reporting accuracy by 25%.", "Automated analytical procedures with Python, reducing processing time by more than 50%.", "Trained 50+ students and staff on Excel automation and data visualization."]
@@ -65,6 +65,6 @@ export const DATA = {
   hackathons: [
     { title: "Johnson & Johnson University Case Competition", dates: "Apr 2025", location: "First place · Team Leader", description: "Led a team of five in an acquisition recommendation and financial analysis using NPV, IRR and discounted payback.", image: "", links: [] },
     { title: "Drexel Camp Business", dates: "Summer 2025 and 2026", location: "Camp Counselor", description: "Mentored high-school participants through business fundamentals and pitch development; the team won the 2025 final pitch competition.", image: "", links: [] },
-    { title: "Delta Sigma Pi", dates: "President", location: "Professional business fraternity", description: "Support professional development, collaboration and student leadership.", image: "", links: [] }
+    { title: "Delta Sigma Pi", dates: "Member", location: "Professional business fraternity", description: "Participate in professional development, collaboration and networking.", image: "", links: [] }
   ],
 } as const;

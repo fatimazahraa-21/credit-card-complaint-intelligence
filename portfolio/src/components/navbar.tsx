@@ -11,8 +11,8 @@ import { DATA } from "@/data/resume";
 
 export default function Navbar() {
   return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-4 z-30">
-      <Dock magnification={48} distance={65} className="portfolio-dock z-50 pointer-events-auto relative h-14 p-1.5 w-fit mx-auto flex gap-1.5 border bg-card/90 backdrop-blur-3xl shadow-[0_0_28px_4px] shadow-primary/10">
+    <div className="pointer-events-none fixed inset-x-0 bottom-3 z-30 md:hidden">
+      <Dock magnification={40} distance={45} className="portfolio-dock z-50 pointer-events-auto relative h-14 p-1.5 w-fit mx-auto flex gap-1.5 border bg-card/90 backdrop-blur-xl shadow-sm">
         {DATA.navbar.map((item) => {
           const isExternal = item.href.startsWith("http");
           return (

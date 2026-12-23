@@ -26,7 +26,7 @@ const BlurFade = ({
   yOffset = 6,
   inView = false,
   inViewMargin = "-50px",
-  blur = "6px",
+  blur = "0px",
 }: BlurFadeProps) => {
   const ref = useRef(null);
   const prefersReducedMotion = useReducedMotion();
@@ -44,7 +44,7 @@ const BlurFade = ({
     <AnimatePresence>
       <motion.div
         ref={ref}
-        initial={prefersReducedMotion ? false : "hidden"}
+        initial={false}
         animate={isInView ? "visible" : "hidden"}
         exit="hidden"
         variants={combinedVariants}
